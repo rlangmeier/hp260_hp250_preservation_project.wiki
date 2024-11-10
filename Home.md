@@ -15,3 +15,5 @@ Cette machine était très en avance sur son temps et a permis d'introduire l'in
 Willkommen bei der Erhaltungsprojekt für die HP 260 und HP 250. Ich arbeitete mit diesen Computern zwischen 1980 und 1992. Das Ziel dieses Projektes ist, einige Aspekte dieses Computers zu dokumentieren und auch Emulatoren zu schreiben. Ich werde auch diese Geräte reparieren. Diese Computer werden auch in eine Informatik Museum ausgestellt.
 
 Diese Maschine war sehr voraus seiner Zeit und ermöglicht die Informationstechnologie in kleinen Unternehmen zu bringen. Dieses Computer hat ein sehr starkes BUSINESS BASIC Programmier Sprache mit viele Erweiterungen wie IMAGE Datenbank und FORMS Bildschirm Management System. Dieses System wurde multi-user und multi-tasking. Viele kleine Unternehmen haben diesen Computer mit spezifischer Verwendung benutzt.
+
+***
