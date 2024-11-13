@@ -1,3 +1,4 @@
+[HP250](../images/hp250 logo.jpg)
 # Home - HP 250 / HP 260 Computer System
 
 Welcome to the HP 260 & HP 250 preservation project. I worked with theses computers from 1980 until 1992. The goal of this project is to document some aspect of this computer and also create emulators. I will also preserve and repair these computers and as a final goal exhibit them in the Bolo Museum.
