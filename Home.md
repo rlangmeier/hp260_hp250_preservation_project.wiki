@@ -1,4 +1,4 @@
-![HP250](/images/hp250 logo.jpg)
+[[/images/hp250 logo.jpg]]
 # Home - HP 250 / HP 260 Computer System
 
 ![HP250](/images/hp250 logo.jpg)
